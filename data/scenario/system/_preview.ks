@@ -1,0 +1,6 @@
+[hidemenubutton] 
+[eval exp="f._system_preview_ks='scene1.ks'"] 
+[preload  storage="./data/bgimage/001.png"  ]
+[preload  storage="./data/bgimage/004.png"  ]
+[preload  storage="./data/fgimage/default/104.png"  ]
+[return] 
